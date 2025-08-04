@@ -1,0 +1,11 @@
+node_modules/
+.env
+
+.vscode-test
+build
+package-lock.json
+certs/
+
+wakeys/
+
+envVar.ts

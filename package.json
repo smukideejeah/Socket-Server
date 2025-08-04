@@ -1,0 +1,52 @@
+{
+  "name": "cloud-extension-api",
+  "version": "7.4.0",
+  "description": "API para extensión Cloud",
+  "main": "build/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node build/index.js",
+    "watch": "ts-node-dev src/index.ts",
+    "db:g": "prisma generate",
+    "db:o": "prisma db push",
+    "db:i": "prisma db pull"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bitsoncloud/cloud-extension-api.git"
+  },
+  "author": "Bits On Cloud LLC",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bitsoncloud/cloud-extension-api/issues"
+  },
+  "homepage": "https://github.com/bitsoncloud/cloud-extension-api#readme",
+  "dependencies": {
+    "@prisma/client": "^6.5.0",
+    "@woocommerce/woocommerce-rest-api": "^1.0.1",
+    "axios": "^1.7.2",
+    "deep-equal": "^2.2.3",
+    "file-type-mime": "^0.4.3",
+    "js-base64": "^3.7.7",
+    "mime-types": "^2.1.35",
+    "nats": "^2.29.3",
+    "pino": "^9.2.0",
+    "pino-pretty": "^11.2.1",
+    "validator": "^13.12.0"
+  },
+  "devDependencies": {
+    "@types/deep-equal": "^1.0.4",
+    "@types/fluent-ffmpeg": "^2.1.27",
+    "@types/js-base64": "^3.3.1",
+    "@types/mime-types": "^2.1.4",
+    "@types/node": "^20.14.8",
+    "@types/request-stats": "^3.0.3",
+    "@types/validator": "^13.12.0",
+    "@types/woocommerce__woocommerce-rest-api": "^1.0.5",
+    "dotenv-webpack": "^8.1.0",
+    "prisma": "^6.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.2"
+  }
+}
